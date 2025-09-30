@@ -1,1 +1,3 @@
 # GitFlowEjercicio
+
+## Branch Strategy
