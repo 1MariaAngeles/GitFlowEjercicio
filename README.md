@@ -1,1 +1,2 @@
-# GitFlowEjercicio
+# GitFlow End-to-End
+## Changelog
